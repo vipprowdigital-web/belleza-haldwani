@@ -14,53 +14,52 @@ const MAROON = "#7d1a3a";
 
 const features = [
   {
-  title: "Practical Classes from Day One",
-  description:
-    "Students learn through regular practice sessions, not just lectures. This helps them understand techniques  with confidence.",
-  icon: <Sparkles className="w-7 h-7" />,
-},
-{
-  title: "Live Model Exposure",
-  description:
-    "Live model practice gives students real experience of different skin types, face shapes, hair textures, and client expectations.",
-  icon: <Users className="w-7 h-7" />,
-},
-{
-  title: "Personal Trainer Guidance",
-  description:
-    "Our trainers guide students personally during practice, correct mistakes, and help them improve their work quality.",
-  icon: <BookOpen className="w-7 h-7" />,
-},
-{
-  title: "Updated Beauty Techniques",
-  description:
-    "Students learn modern makeup, hair, nail, skin, and beauty techniques that match current industry trends.",
-  icon: <Award className="w-7 h-7" />,
-},
-{
-  title: "Portfolio Support",
-  description:
-    "Students get opportunities to create work that can be used for their professional portfolio and social media promotion.",
-  icon: <Briefcase className="w-7 h-7" />,
-},
-{
-  title: "Certification & Career Guidance",
-  description:
-    "After course completion, students receive certification and guidance for freelancing, salon jobs, bridal bookings, and business setup.",
-  icon: <Camera className="w-7 h-7" />,
-},
+    title: "Practical Classes from Day One",
+    description:
+      "Students learn through regular practice sessions, . This helps them understand techniques with confidence.",
+    icon: <Sparkles className="w-6 h-6 md:w-7 md:h-7" />,
+  },
+  {
+    title: "Live Model Exposure",
+    description:
+      "Live model practice gives students real experience of different skin types, face shapes, hair textures..",
+    icon: <Users className="w-6 h-6 md:w-7 md:h-7" />,
+  },
+  {
+    title: "Personal Trainer Guidance",
+    description:
+      "Our trainers guide studentsduring practice, correct mistakes,  improve their work quality.",
+    icon: <BookOpen className="w-6 h-6 md:w-7 md:h-7" />,
+  },
+  {
+    title: "Updated Beauty Techniques",
+    description:
+      "Students learn modern makeup, hair, nail, skin, that match current industry trends.",
+    icon: <Award className="w-6 h-6 md:w-7 md:h-7" />,
+  },
+  {
+    title: "Portfolio Support",
+    description:
+      "Students get opportunities to create work that can be used for their professional portfolio .",
+    icon: <Briefcase className="w-6 h-6 md:w-7 md:h-7" />,
+  },
+  {
+    title: "Certification & Career Guidance",
+    description:
+      "After course completion, students receive certification and guidance for freelancing, salon jobss.",
+    icon: <Camera className="w-6 h-6 md:w-7 md:h-7" />,
+  },
 ];
 
 const WhyChooseUs = () => {
   return (
     <section
-      className="py-24 px-6 overflow-hidden"
+      className="py-20 md:py-24 px-4 md:px-6 overflow-hidden"
       style={{ background: "#ffffff" }}
     >
       <div className="max-w-6xl mx-auto">
-
-        {/* ── Header ── */}
-        <div className="text-center mb-16">
+        {/* Header */}
+        <div className="text-center mb-12 md:mb-16">
           <motion.p
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -84,7 +83,7 @@ const WhyChooseUs = () => {
             transition={{ delay: 0.1, duration: 0.7 }}
             style={{
               fontFamily: "'Cormorant Garamond', serif",
-              fontSize: "clamp(32px, 4vw, 48px)",
+              fontSize: "clamp(30px, 4vw, 48px)",
               fontWeight: 700,
               color: MAROON,
               marginTop: "12px",
@@ -92,26 +91,26 @@ const WhyChooseUs = () => {
               lineHeight: 1.15,
             }}
           >
-            Why Students Choose {" "}
-            <em style={{ fontStyle: "italic", color: "#5a1228" }}>Belleza Beauty School Haldwani
-</em>
+            Why Students Choose{" "}
+            <em style={{ fontStyle: "italic", color: "#5a1228" }}>
+              Belleza Beauty School Haldwani
+            </em>
           </motion.h2>
 
-          <div style={{
-            width: "40px",
-            height: "2px",
-            background: MAROON,
-            borderRadius: "2px",
-            margin: "16px auto 0",
-            opacity: 0.5,
-          }} />
+          <div
+            style={{
+              width: "40px",
+              height: "2px",
+              background: MAROON,
+              borderRadius: "2px",
+              margin: "16px auto 0",
+              opacity: 0.5,
+            }}
+          />
         </div>
 
-        {/* ── Circle Cards Grid ── */}
-        <div
-          className="grid grid-cols-2 md:grid-cols-3"
-          style={{ gap: "28px", justifyItems: "center" }}
-        >
+        {/* Circle Cards Grid */}
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6 md:gap-8 place-items-center">
           {features.map((item, index) => (
             <motion.div
               key={index}
@@ -119,64 +118,31 @@ const WhyChooseUs = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1, duration: 0.7 }}
-              whileHover={{ scale: 1.05, transition: { duration: 0.3 } }}
+              whileHover={{ scale: 1.04, transition: { duration: 0.3 } }}
+              className="w-full max-w-[165px] sm:max-w-[210px] md:max-w-[260px] aspect-square rounded-full bg-white border border-[#f0e4d8] flex flex-col items-center justify-center text-center shadow-sm hover:shadow-xl transition-all duration-300"
               style={{
-                width: "220px",
-                height: "220px",
-                borderRadius: "50%",
-                background: "#ffffff",
-                border: "1.5px solid #f0e4d8",
-                display: "flex",
-                flexDirection: "column",
-                alignItems: "center",
-                justifyContent: "center",
-                textAlign: "center",
-                padding: "28px",
-                gap: "12px",
-                cursor: "default",
-                boxShadow: "0 2px 16px rgba(125,26,58,0.06)",
-                flexShrink: 0,
+                padding: "14px",
               }}
-              onMouseEnter={e =>
-                e.currentTarget.style.boxShadow = "0 8px 32px rgba(125,26,58,0.15)"
-              }
-              onMouseLeave={e =>
-                e.currentTarget.style.boxShadow = "0 2px 16px rgba(125,26,58,0.06)"
-              }
             >
               {/* Icon */}
-              <div style={{
-                width: "52px",
-                height: "52px",
-                borderRadius: "50%",
-                background: "#f5e8d8",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                color: MAROON,
-                flexShrink: 0,
-              }}>
+              <div
+                className="w-12 h-12 sm:w-14 sm:h-14 md:w-[60px] md:h-[60px] rounded-full flex items-center justify-center mb-2 md:mb-3"
+                style={{
+                  background: "#f5e8d8",
+                  color: MAROON,
+                  flexShrink: 0,
+                }}
+              >
                 {item.icon}
               </div>
 
               {/* Title */}
-              <h3 style={{
-                fontSize: "13px",
-                fontWeight: 700,
-                color: "#1a1a1a",
-                lineHeight: 1.3,
-                letterSpacing: "-0.1px",
-              }}>
+              <h3 className="text-[11px] sm:text-[13px] md:text-[15px] font-bold text-[#1a1a1a] leading-tight px-1 mb-1 md:mb-2">
                 {item.title}
               </h3>
 
               {/* Description */}
-              <p style={{
-                fontSize: "11px",
-                color: "#444444",
-                lineHeight: 1.6,
-                fontWeight: 400,
-              }}>
+              <p className="text-[9px] sm:text-[11px] md:text-[12px] text-[#444444] leading-snug md:leading-relaxed font-normal px-1 line-clamp-4 md:line-clamp-none">
                 {item.description}
               </p>
             </motion.div>
@@ -187,7 +153,7 @@ const WhyChooseUs = () => {
   );
 };
 
-export default WhyChooseUs;
+export default WhyChooseUs;;
 
 // import { motion } from "framer-motion";
 // import {
