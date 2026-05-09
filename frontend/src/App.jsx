@@ -24,11 +24,11 @@ function App() {
     <div className="flex flex-col justify-center items-center bg-light">
       
       <HeroSection />
-      
+       <LeadForm />
       <About />
       <WhyChooseUs />
       <Courses />
-      <LeadForm />
+      
       <TrainingTimeline />
       <WhatYouGet />
       <PortfolioSection />

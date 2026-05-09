@@ -102,7 +102,7 @@ const PortfolioSection = () => {
           variants={itemVariants}
           className="text-secondary font-semibold text-md max-w-2xl mx-auto leading-tight tracking-tight"
         >
-         These portfolio-building sessions help students promote themselves online, approach clients, apply for salon jobs, and start freelancing with more confidence.
+         
 
         </motion.p>
       </motion.div>

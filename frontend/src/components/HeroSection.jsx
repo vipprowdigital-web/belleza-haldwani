@@ -68,19 +68,19 @@ export default function HeroSection() {
           style={{
             fontFamily: "'Cormorant Garamond', serif",
             color: MAROON,
-            fontSize: "clamp(32px, 6vw, 64px)",
-            fontWeight: 300,
+            fontSize: "clamp(38px, 7vw, 82px)",
+            fontWeight: 500,
           }}
         >
           Haldwani's
           <br />
           <em
             style={{ fontStyle: "italic", fontWeight: 400, color: "#5a1228" }}
-          >
-            Premium Beauty Academy
+          >Beauty
+            
           </em>
           <br />
-          for Career-Ready Training
+            Training
         </motion.h1>
 
         <motion.div
@@ -102,45 +102,16 @@ export default function HeroSection() {
             letterSpacing: "0.4px",
           }}
         >
-          Step into the beauty industry with confidence.{" "}
+          At Belleza Beauty School Haldwani.{" "}
           <span style={{ fontWeight: 500, color: MAROON }}>
-            At Belleza Beauty School Haldwani
+           learn professional Makeup, Hair, Nails, Skin through practical classes, live model sessions,
           </span>
-          , learn professional Makeup, Hair, Nails, Skin &amp; Cosmetology
-          through practical classes, live model sessions, expert guidance, and
+          ,  &amp; 
+           and
           portfolio-building support.
         </motion.p>
 
-        <motion.div
-          variants={fadeUp}
-          className="flex flex-wrap justify-center gap-5 mb-7"
-        >
-          {["Expert Guidance", "Flexible Batches", "Career Support"].map(
-            (f) => (
-              <span
-                key={f}
-                className="flex items-center gap-2 uppercase"
-                style={{
-                  color: MAROON,
-                  fontWeight: 400,
-                  fontSize: 11,
-                  letterSpacing: "1.2px",
-                }}
-              >
-                <span
-                  style={{
-                    width: 5,
-                    height: 5,
-                    borderRadius: "50%",
-                    background: MAROON,
-                    display: "inline-block",
-                  }}
-                />
-                {f}
-              </span>
-            )
-          )}
-        </motion.div>
+       
 
         <motion.div
           variants={fadeUp}
@@ -201,53 +172,7 @@ export default function HeroSection() {
           </motion.button>
         </motion.div>
 
-        <motion.div
-          variants={fadeUp}
-          className="flex flex-wrap justify-center gap-4"
-        >
-          {[
-            { num: "500+", label: "Students Trained" },
-            { num: "10+", label: "Expert Trainers" },
-            { num: "100%", label: "Placement Support" },
-          ].map((s) => (
-            <div
-              key={s.label}
-              style={{
-                background: "#fff8f3",
-                border: "1px solid rgba(125,26,58,0.12)",
-                borderRadius: 14,
-                padding: "14px 24px",
-                textAlign: "center",
-                minWidth: 105,
-              }}
-            >
-              <p
-                style={{
-                  fontFamily: "'Cormorant Garamond', serif",
-                  fontSize: 30,
-                  fontWeight: 400,
-                  color: MAROON,
-                  margin: 0,
-                  lineHeight: 1,
-                }}
-              >
-                {s.num}
-              </p>
-              <p
-                style={{
-                  fontSize: 10,
-                  letterSpacing: "1.5px",
-                  textTransform: "uppercase",
-                  color: "#9a6a6a",
-                  margin: "6px 0 0",
-                  fontWeight: 400,
-                }}
-              >
-                {s.label}
-              </p>
-            </div>
-          ))}
-        </motion.div>
+        
       </motion.div>
 
       {/* IMAGE SECTION - Now Below Content */}

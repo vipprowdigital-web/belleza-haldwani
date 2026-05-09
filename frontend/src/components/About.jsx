@@ -192,10 +192,7 @@ export default function About() {
               fontWeight: 300,
             }}
           >
-            Here, learning is not limited to classroom theory. Students practice
-            techniques, understand products, work on models, build a portfolio,
-            and receive career guidance to prepare for real beauty industry
-            opportunities.
+            
           </p>
 
           {/* Stat Cards */}
