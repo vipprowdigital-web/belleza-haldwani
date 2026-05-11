@@ -5,11 +5,11 @@ const AdmissionsCTA = () => {
   return (
     <section className="relative py-24 px-6 bg-light overflow-hidden flex flex-col items-center justify-center">
       {/* Large Background Decorative Text */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 select-none pointer-events-none">
-        <h2 className="text-[9.3rem] font-bold text-secondary opacity-20 whitespace-nowrap uppercase tracking-tighter">
-          HALDWANI
-        </h2>
-      </div>
+     <div className="absolute inset-0 flex items-center justify-center select-none pointer-events-none overflow-hidden">
+  <h2 className="text-[4.8rem] sm:text-[6rem] md:text-[9.3rem] font-bold text-secondary opacity-20 whitespace-nowrap uppercase tracking-tighter text-center leading-none">
+    HALDWANI
+  </h2>
+</div>
 
       <div className="relative z-10 max-w-4xl text-center">
         {/* Animated Badge */}

@@ -47,12 +47,8 @@ const WhatYouGet = () => {
 
               {/* Overlay Badge */}
               <div className="absolute top-8 left-8 bg-light/90 backdrop-blur-md px-6 py-2 rounded-2xl shadow-xl border border-light">
-                <div className="text-primary font-bold text-md">
-                  Premium Facility
-                </div>
-                <div className="text-secondary text-xs font-bold uppercase tracking-tighter">
-                  Bazpur, Uttarakhand
-                </div>
+                
+                
               </div>
             </div>
           </motion.div>
