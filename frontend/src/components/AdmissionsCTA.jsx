@@ -34,7 +34,7 @@ const AdmissionsCTA = () => {
           className="text-primary text-3xl md:text-5xl font-bold tracking-tighter mb-8 leading-[1.1]"
         >
           Admissions Open  <br />
-          <span className="text-secondary italic font-serif">
+          <span className="text-secondary normal font-serif">
            for Haldwani Branch
           </span>
         </motion.h2>

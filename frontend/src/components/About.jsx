@@ -76,7 +76,7 @@ export default function About() {
           >
             <p
               style={{
-                fontFamily: "'Cormorant Garamond', serif",
+                fontFamily: "'Montserrat', sans-serif",
                 fontSize: "34px",
                 fontWeight: 700,
                 color: MAROON,
@@ -144,7 +144,7 @@ export default function About() {
           {/* Title */}
           <h2
             style={{
-              fontFamily: "'Cormorant Garamond', serif",
+              fontFamily: "'Montserrat', sans-serif",
               fontSize: "clamp(30px, 3.2vw, 44px)",
               fontWeight: 700,
               color: MAROON,
@@ -153,7 +153,7 @@ export default function About() {
             }}
           >
             Learn Beauty{" "}
-            <em style={{ fontStyle: "italic", color: "#5a1228" }}>
+            <em style={{ fontStyle: "normal", color: "#5a1228" }}>
               Professionally.
             </em>{" "}
             Build Your Career Confidently.
@@ -174,7 +174,7 @@ export default function About() {
               style={{
                 color: MAROON,
                 fontWeight: 500,
-                fontStyle: "italic",
+                fontStyle: "normal",
               }}
             >
               beauty skills in a structured, practical, and professional way.
@@ -196,78 +196,57 @@ export default function About() {
           </p>
 
           {/* Stat Cards */}
-          <div
-            style={{
-              display: "grid",
-              gridTemplateColumns: "1fr 1fr",
-              gap: "14px",
-              marginTop: "6px",
-            }}
-          >
-            {[
-              { icon: "★", title: "Advanced Level", sub: "From Basic to Pro" },
-              { icon: "✦", title: "Live Models", sub: "Hands-on Practice" },
-            ].map(({ icon, title, sub }, i) => (
-              <motion.div
-                key={title}
-                initial={{ opacity: 0, y: 16 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: 0.3 + i * 0.1 }}
-                style={{
-                  border: "1px solid #f0e4d8",
-                  borderRadius: "12px",
-                  padding: "18px 20px",
-                  background: "#ffffff",
-                }}
-              >
-                <div
-                  style={{
-                    display: "flex",
-                    alignItems: "center",
-                    gap: "10px",
-                    marginBottom: "8px",
-                  }}
-                >
-                  <div
-                    style={{
-                      width: "30px",
-                      height: "30px",
-                      borderRadius: "8px",
-                      background: "#f5e8d8",
-                      display: "flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      color: MAROON,
-                      fontSize: "14px",
-                      flexShrink: 0,
-                    }}
-                  >
-                    {icon}
-                  </div>
-                  <p
-                    style={{
-                      fontSize: "14px",
-                      fontWeight: 600,
-                      color: MAROON,
-                    }}
-                  >
-                    {title}
-                  </p>
-                </div>
+         {/* Stat Cards */}
+<div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2">
+  {[
+    { icon: "★", title: "Advanced Level", sub: "From Basic to Pro" },
+    { icon: "✦", title: "Live Models", sub: "Hands-on Practice" },
+  ].map(({ icon, title, sub }, i) => (
+    <motion.div
+      key={title}
+      initial={{ opacity: 0, y: 16 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6, delay: 0.3 + i * 0.1 }}
+      className="w-50 border border-[#f0e4d8] rounded-xl bg-white p-5"
+    >
+      <div className="flex items-center gap-3 mb-3">
+        <div
+          className="w-9 h-9 rounded-lg flex items-center justify-center shrink-0"
+          style={{
+            background: "#f5e8d8",
+            color: MAROON,
+            fontSize: "14px",
+          }}
+        >
+          {icon}
+        </div>
 
-                <p
-                  style={{
-                    fontSize: "12px",
-                    color: "#b89090",
-                    paddingLeft: "40px",
-                  }}
-                >
-                  {sub}
-                </p>
-              </motion.div>
-            ))}
-          </div>
+        <p
+          className="m-0 leading-tight"
+          style={{
+            fontSize: "14px",
+            fontWeight: 600,
+            color: MAROON,
+          }}
+        >
+          {title}
+        </p>
+      </div>
+
+      <p
+        className="m-0 leading-relaxed"
+        style={{
+          fontSize: "12px",
+          color: "#b89090",
+          paddingLeft: "48px",
+        }}
+      >
+        {sub}
+      </p>
+    </motion.div>
+  ))}
+</div>
         </motion.div>
       </div>
 
@@ -291,7 +270,7 @@ export default function About() {
           style={{
             alignSelf: "flex-start",
             marginLeft: "clamp(16px, 8vw, 80px)",
-            fontFamily: "'Cormorant Garamond', serif",
+            fontFamily: "'Montserrat', sans-serif",
             fontSize: "90px",
             color: "#f5e8d8",
             lineHeight: "0.6",
@@ -303,7 +282,7 @@ export default function About() {
 
         <p
           style={{
-            fontFamily: "'Cormorant Garamond', serif",
+            fontFamily: "'Montserrat', sans-serif",
             fontSize: "clamp(22px, 3vw, 34px)",
             color: "#f5e8d8",
             lineHeight: 1.65,
@@ -314,7 +293,7 @@ export default function About() {
           At Belleza, students don't just learn techniques —
           <br />
           they learn how to work confidently in the{" "}
-          <em style={{ fontStyle: "italic", color: "#f0c8a0" }}>
+          <em style={{ fontStyle: "normal", color: "#f0c8a0" }}>
             real beauty industry.
           </em>
         </p>
@@ -404,7 +383,7 @@ export default function About() {
 //                 </h4>
 //                 <h2 className="font-bold tracking-tighter text-primary text-4xl md:text-5xl leading-tight">
 //                   About{" "}
-//                   <span className="text-secondary italic">
+//                   <span className="text-secondary normal">
 //                     Belleza Beauty School
 //                   </span>{" "}
 //                  Bazpur
@@ -420,7 +399,7 @@ export default function About() {
 //               >
 //                 <p>
 //                   Belleza Beauty School Bazpur is a{" "}
-//                   <span className="text-primary font-semibold italic">
+//                   <span className="text-primary font-semibold normal">
 //                     premium beauty academy
 //                   </span>{" "}
 //                   designed for students who want to build a successful career in
@@ -478,7 +457,7 @@ export default function About() {
 //           At Belleza, students don’t just learn techniques —
 //           <br />
 //           they learn how to work confidently in the{" "}
-//           <span className="text-secondary font-serif italic">
+//           <span className="text-secondary font-serif normal">
 //             {" "}
 //             real beauty industry.
 //           </span>

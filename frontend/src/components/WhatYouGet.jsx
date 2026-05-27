@@ -67,7 +67,7 @@ const WhatYouGet = () => {
 
             <h2 className="text-primary text-4xl md:text-5xl font-bold mb-8 tracking-tight">
               What You Get at{" "}
-              <span className="text-secondary italic font-serif">
+              <span className="text-secondary normal font-serif">
                 Belleza Haldwani
               </span>
             </h2>
@@ -151,7 +151,7 @@ export default WhatYouGet;
 //             </h4>
 //             <h2 className="text-primary text-4xl md:text-5xl font-bold mb-8 tracking-tight">
 //               What You Get at{" "}
-//               <span className="text-secondary italic font-serif">Belleza  Bazpur</span>
+//               <span className="text-secondary normal font-serif">Belleza  Bazpur</span>
 //             </h2>
 
 //             <p className="text-secondary font-semibold mb-10 text-lg leading-tight tracking-tight">

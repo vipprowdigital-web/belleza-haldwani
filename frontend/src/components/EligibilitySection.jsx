@@ -43,7 +43,7 @@ const candidates = [
 
 const EligibilitySection = () => {
   return (
-    <section className="py-24 px-6 bg-light">
+    <section className="py-8 px-6 bg-light">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center mb-16">
@@ -53,7 +53,7 @@ const EligibilitySection = () => {
             className="text-primary text-4xl md:text-5xl font-bold tracking-tight mb-4"
           >
             You can join{" "}
-            <span className="text-secondary italic font-serif">
+            <span className="text-secondary normal font-serif">
               Belleza Haldwani if you are:
             </span>
           </motion.h2>
@@ -103,7 +103,7 @@ const EligibilitySection = () => {
           transition={{ delay: 0.8 }}
           className="mt-16 text-center max-w-2xl mx-auto"
         >
-          <p className="text-secondary font-bold text-lg leading-relaxed italic">
+          <p className="text-secondary font-bold text-lg leading-relaxed normal">
             "No previous experience is required. You can start from basic level
             and grow step by step."
           </p>

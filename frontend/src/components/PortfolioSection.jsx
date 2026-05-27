@@ -43,7 +43,7 @@ const PortfolioSection = () => {
 
   return (
     <section
-      className="relative w-full py-24 px-6 bg-light overflow-hidden flex flex-col items-center justify-center text-center"
+      className="relative w-full py-8 px-6 bg-light overflow-hidden flex flex-col items-center justify-center text-center"
       id="portfolio"
     >
       {/* Decorative Background Elements */}
@@ -83,7 +83,7 @@ const PortfolioSection = () => {
           className="text-primary text-3xl md:text-5xl font-bold tracking-tighter mb-8 leading-[1.1]"
         >
          Practice Today<br />
-          <span className="text-secondary italic font-serif">
+          <span className="text-secondary normal font-serif">
             Present Your Work Tomorrow.
           </span>
         </motion.h2>
@@ -213,7 +213,7 @@ export default PortfolioSection;
 //           className="text-primary text-3xl md:text-5xl font-bold tracking-tighter mb-8 leading-[1.1]"
 //         >
 //           Create Work  <br />
-//           <span className="text-secondary italic font-serif">
+//           <span className="text-secondary normal font-serif">
 //             That You Can Show Proudly
 //           </span>
 //         </motion.h2>

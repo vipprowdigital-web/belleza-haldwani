@@ -7,6 +7,20 @@
    --color-light: #ffffff;
 }
 
+html,
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+*,
+em,
+i,
+.normal,
+[class*="normal"],
+.font-serif {
+  font-style: normal !important;
+}
+
 /* BACKGROUND CLASSES */
 .bg-primary {
   background-color: var(--color-primary);

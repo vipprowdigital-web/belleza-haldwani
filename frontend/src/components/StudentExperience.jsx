@@ -40,7 +40,7 @@ const StudentExperience = () => {
 
   return (
     <section
-      className="w-full py-24 px-6 bg-white overflow-hidden"
+      className="w-full py-8 px-6 bg-white overflow-hidden"
       id="testimony"
     >
       <div className="max-w-5xl mx-auto text-center">
@@ -61,7 +61,7 @@ const StudentExperience = () => {
           className="text-primary text-3xl md:text-5xl font-bold tracking-tight mb-14"
         >
           What Our{" "}
-          <span className="text-secondary italic font-serif">Students Say</span>
+          <span className="text-secondary normal font-serif">Students Say</span>
         </motion.h2>
 
         {/* Testimonial Box */}
@@ -100,7 +100,7 @@ const StudentExperience = () => {
               </div>
 
               {/* Testimonial Text */}
-              <p className="text-primary/80 text-lg md:text-2xl italic leading-relaxed font-medium mb-8">
+              <p className="text-primary/80 text-lg md:text-2xl normal leading-relaxed font-medium mb-8">
                 {active.text}
               </p>
 
@@ -205,7 +205,7 @@ export default StudentExperience;
 //           </motion.div>
 //           <h2 className="text-light text-3xl md:text-5xl font-bold tracking-tight">
 //             Voices of{" "}
-//             <span className="italic font-serif text-accent">Confidence</span>
+//             <span className="normal font-serif text-accent">Confidence</span>
 //           </h2>
 //         </div>
 
@@ -224,7 +224,7 @@ export default StudentExperience;
 //               transition={{ duration: 0.8, ease: [0.4, 0, 0.2, 1] }}
 //               className="absolute inset-0 flex flex-col items-center justify-center text-center px-4 md:px-20"
 //             >
-//               <p className="text-light text-md md:text-xl font-medium leading-relaxed mb-8 italic">
+//               <p className="text-light text-md md:text-xl font-medium leading-relaxed mb-8 normal">
 //                 "{testimonials[index].text}"
 //               </p>
 

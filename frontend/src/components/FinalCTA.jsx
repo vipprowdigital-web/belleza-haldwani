@@ -3,7 +3,7 @@ import { Phone, MapPin, Calendar } from "lucide-react";
 
 const FinalCTA = () => {
   return (
-    <section className="py-20 bg-light relative overflow-hidden">
+    <section className="py-20  pt-8 pb-16 px-6 overflow-hidden">
       <div className="max-w-8xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Content Column */}
@@ -16,7 +16,7 @@ const FinalCTA = () => {
             <div>
               <h2 className="text-primary text-2xl md:text-5xl font-bold tracking-tighter leading-tight mb-3">
                 Start Your Beauty Career <br />
-                <span className="text-secondary italic font-serif">
+                <span className="text-secondary normal font-serif">
                   with Belleza Haldwani ?
                 </span>
               </h2>

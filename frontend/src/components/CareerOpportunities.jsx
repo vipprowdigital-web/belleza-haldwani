@@ -54,7 +54,7 @@ const CareerOpportunities = () => {
             className="text-primary text-4xl md:text-5xl font-bold tracking-tight mb-2"
           >
           Your Career{" "}
-            <span className="text-secondary italic font-serif">
+            <span className="text-secondary normal font-serif">
             After Belleza Haldwani
 
             </span>

@@ -22,14 +22,14 @@ import Courses from "./components/Courses";
 function App() {
   return (
     <div className="flex flex-col justify-center items-center bg-light">
-      
       <HeroSection />
-       <LeadForm />
+      <LeadForm />
+      <Courses />
+
+      <TrainingTimeline />
       <About />
       <WhyChooseUs />
-      <Courses />
-      
-      <TrainingTimeline />
+
       <WhatYouGet />
       <PortfolioSection />
       <CareerOpportunities />
